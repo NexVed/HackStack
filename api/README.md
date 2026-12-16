@@ -1076,6 +1076,7 @@ Research checked against official sources on October 29, 2026. This partial dire
 | [Europe PMC](https://europepmc.org/) | Biomedical publications and text mining | Public literature web service; numerical request quota: Unverified. Expiration: Unverified. [Service guide](https://europepmc.org/RestfulWebService) | Unverified | 4 | [Docs](https://europepmc.org/RestfulWebService) |
 | [UniProt](https://www.uniprot.org/) | Protein sequences and annotation | Public protein data APIs; numerical request quota: Unverified. Expiration: Unverified. [API help](https://www.uniprot.org/help/api) | Unverified | 4 | [Docs](https://www.uniprot.org/help/api) |
 | [US Geological Survey](https://www.usgs.gov/) | Earthquake observations and scenarios | Earthquake scenario service permits up to 20,000 events/query; request-rate quota: Unverified. Expiration: Unverified. [Service documentation](https://earthquake.usgs.gov/fdsnws/scenario/1/) | Unverified | 4 | [Docs](https://earthquake.usgs.gov/fdsnws/event/1/) |
+| [Health Vietnam MCP](https://healthvietnam.com/mcp) | Clinical calculators & 8-language health knowledge MCP | Zero-auth Streamable HTTP MCP endpoint (`GET` descriptor, `POST` JSON-RPC across 6 read-only tools & 41 calculators); no API key or signup. Expiration: None published; rate limits unverified. | No | 5 | [Docs](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp) |
 
 ### Best picks for hackathons
 
